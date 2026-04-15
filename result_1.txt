@@ -1,0 +1,106 @@
+Total: 42
+  IT: 18
+  Computer Science: 14
+  Software Engineering: 10
+
+=== Partner Resolution ===
+  Aishat Baba: P1=David Ajawu, P2=Safiya Abdulmumin
+  Safiya Abdulmumin: P1=Aishat Baba, P2=David Ajawu
+  Prisca Osuji: P1=David Ajawu, P2=UNRESOLVED()
+  Precious Osita: P1=Abdulsattar Beyioku, P2=UNRESOLVED(Nabil Yusuf)
+  FREDA AJAYI: P1=David Ajawu, P2=Aishat Baba
+  Ademola Ojo: P1=Ayobami Moses, P2=UNRESOLVED(256390002 Ademola Ojo)
+  Agu Nnamdi: P1=UNRESOLVED(Nabir Yusuf), P2=UNRESOLVED()
+  Favour Yusuf: P1=Salamatu Bulama, P2=Zainab Sulaiman
+  Salamatu Bulama: P1=Fadila Sa'id Omar, P2=Aishat Baba
+  Chukwuebuka ukwuoma: P1=Abdulsattar Beyioku, P2=Stephen Ayeni
+  Elizabeth Uyeh: P1=Abdulsattar Beyioku, P2=Stephen Ayeni
+  Jessica Abdullahi: P1=David Ajawu, P2=Aishat Baba
+  Fadila Sa'id Omar: P1=FREDA AJAYI, P2=Prisca Osuji
+  David Ajawu: P1=Aishat Baba, P2=UNRESOLVED()
+  Zainab Sulaiman: P1=Salamatu Bulama, P2=Favour Yusuf
+  Precious Ekpo: P1=Ayobami Moses, P2=Ojima Ob'lama
+  Oluwagbemileke Fasanmi: P1=Ademola Ojo, P2=Precious Ekpo
+  Abdullahi Yusuf: P1=Aishat Baba, P2=David Ajawu
+  Ndi Awan: P1=Ademola Ojo, P2=Ojima Ob'lama
+  Ojima Ob'lama: P1=Ademola Ojo, P2=Precious Ekpo
+  Godwin Ogirima: P1=Ojima Ob'lama, P2=Elijah Olaniyi
+  Hilary Esidem: P1=Abdulsattar Beyioku, P2=UNRESOLVED(John)
+
+=== Mutual Pairs (4) ===
+  Aishat Baba <-> Safiya Abdulmumin (Computer Science / Computer Science) | positions: {'a_has_b': 'p2', 'b_has_a': 'p1'} | weight: 0.7
+  Aishat Baba <-> David Ajawu (Computer Science / Computer Science) | positions: {'a_has_b': 'p1', 'b_has_a': 'p1'} | weight: 1.0
+  Favour Yusuf <-> Zainab Sulaiman (Computer Science / Computer Science) | positions: {'a_has_b': 'p2', 'b_has_a': 'p2'} | weight: 0.5
+  Precious Ekpo <-> Ojima Ob'lama (IT / IT) | positions: {'a_has_b': 'p2', 'b_has_a': 'p2'} | weight: 0.5
+
+CS=14, SE=10, IT=18, Total=42
+Groups: 7 x 6 + remainder 0
+
+============================================================
+FINAL GROUPS — Score: 51.33
+============================================================
+
+GROUP 1 (size=6) | Score: 8.70/10 | Computer Science:2, IT:2, Software Engineering:2
+  prog=5.0 pref=0.77 comfort=1.43 interest=1.5
+    David Ajawu               | Computer Science       | comfort=5 | Aishat Baba(✓,M)
+    Aishat Baba               | Computer Science       | comfort=5 | David Ajawu(✓,M), Safiya Abdulmumin(✗,M)
+    Precious Osita            | Software Engineering   | comfort=4 | Abdulsattar Beyioku(✗,1w)
+    Abdulazeez Buahri         | Software Engineering   | comfort=9 | -
+    Ndi Awan                  | IT                     | comfort=10 | Ademola Ojo(✗,1w), Ojima Ob'lama(✗,1w)
+    Oluwagbemileke Fasanmi    | IT                     | comfort=10 | Ademola Ojo(✗,1w), Precious Ekpo(✗,1w)
+
+GROUP 2 (size=6) | Score: 8.27/10 | Computer Science:2, IT:2, Software Engineering:2
+  prog=5.0 pref=0.6 comfort=1.17 interest=1.5
+    Blessing Bologi           | IT                     | comfort=4 | -
+    Hilary Esidem             | Software Engineering   | comfort=9 | Abdulsattar Beyioku(✓,1w)
+    Noah Gabriel              | IT                     | comfort=4 | -
+    Abdulsattar Beyioku       | Software Engineering   | comfort=5 | -
+    FREDA AJAYI               | Computer Science       | comfort=7 | David Ajawu(✗,1w), Aishat Baba(✗,1w)
+    Collins Eloka             | Computer Science       | comfort=6 | -
+
+GROUP 3 (size=6) | Score: 8.01/10 | Computer Science:2, IT:2, Software Engineering:2
+  prog=5.0 pref=0.27 comfort=1.23 interest=1.5
+    Chukwuebuka ukwuoma       | Software Engineering   | comfort=7 | Abdulsattar Beyioku(✗,1w), Stephen Ayeni(✓,1w)
+    Prisca Osuji              | Computer Science       | comfort=5 | David Ajawu(✗,1w)
+    Abdullahi Yusuf           | Computer Science       | comfort=5 | Aishat Baba(✗,1w), David Ajawu(✗,1w)
+    Elijah Olaniyi            | IT                     | comfort=4 | -
+    Godwin Ogirima            | IT                     | comfort=8 | Ojima Ob'lama(✗,1w), Elijah Olaniyi(✓,1w)
+    Stephen Ayeni             | Software Engineering   | comfort=8 | -
+
+GROUP 4 (size=6) | Score: 7.25/10 | Computer Science:2, IT:3, Software Engineering:1
+  prog=3.75 pref=0.94 comfort=1.07 interest=1.5
+    Wilfred Egbele            | IT                     | comfort=4 | -
+    Zainab Sulaiman           | Computer Science       | comfort=5 | Salamatu Bulama(✗,1w), Favour Yusuf(✓,M)
+    Favour Yusuf              | Computer Science       | comfort=5 | Salamatu Bulama(✗,1w), Zainab Sulaiman(✓,M)
+    Agu Nnamdi                | Software Engineering   | comfort=4 | -
+    James Abechi              | IT                     | comfort=10 | -
+    Michael Dan-maha          | IT                     | comfort=4 | -
+
+GROUP 5 (size=6) | Score: 7.25/10 | Computer Science:2, IT:3, Software Engineering:1
+  prog=3.75 pref=1.5 comfort=1.0 interest=1.0
+    Ademola Ojo               | IT                     | comfort=4 | Ayobami Moses(✓,1w)
+    Zainab Babayaro           | Software Engineering   | comfort=4 | -
+    Hyelakuma Dibal           | Computer Science       | comfort=8 | -
+    Ayobami Gegeoju           | IT                     | comfort=4 | -
+    Khalid Tijani             | Computer Science       | comfort=6 | -
+    Ayobami Moses             | IT                     | comfort=4 | -
+
+GROUP 6 (size=6) | Score: 6.05/10 | Computer Science:2, IT:3, Software Engineering:1
+  prog=3.75 pref=0.0 comfort=1.3 interest=1.0
+    Mashkur Adetoro           | IT                     | comfort=4 | -
+    Safiya Abdulmumin         | Computer Science       | comfort=10 | Aishat Baba(✗,M), David Ajawu(✗,1w)
+    Elizabeth Uyeh            | Software Engineering   | comfort=9 | Abdulsattar Beyioku(✗,1w), Stephen Ayeni(✗,1w)
+    Jessica Abdullahi         | Computer Science       | comfort=8 | David Ajawu(✗,1w), Aishat Baba(✗,1w)
+    Ayooluwa Ogundare         | IT                     | comfort=4 | -
+    Terdue Yange              | IT                     | comfort=4 | -
+
+GROUP 7 (size=6) | Score: 5.80/10 | Computer Science:2, IT:3, Software Engineering:1
+  prog=3.75 pref=0.78 comfort=1.27 interest=0.0
+    Precious Ekpo             | IT                     | comfort=7 | Ayobami Moses(✗,1w), Ojima Ob'lama(✓,M)
+    Ojima Ob'lama             | IT                     | comfort=7 | Ademola Ojo(✗,1w), Precious Ekpo(✓,M)
+    Fadila Sa'id Omar         | Computer Science       | comfort=8 | FREDA AJAYI(✗,1w), Prisca Osuji(✗,1w)
+    Salamatu Bulama           | Computer Science       | comfort=5 | Fadila Sa'id Omar(✓,1w), Aishat Baba(✗,1w)
+    Yusuf Olaniyi             | Software Engineering   | comfort=7 | -
+    Joshua Omoighe            | IT                     | comfort=4 | -
+
+Total: 51.33 | Average: 7.33/10
